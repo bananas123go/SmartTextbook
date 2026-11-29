@@ -57,6 +57,8 @@ cd SmartTextbook
 
 也可以直接用 **Android Studio** 或 **AndroidIDE（手机端）** 打开工程运行。
 
+每次 push 到 `main`，GitHub Actions 会自动构建 Debug APK，可在 [Actions](https://github.com/bananas123go/SmartTextbook/actions) 页面的 Artifacts 下载。
+
 - Gradle 8.1.1、AGP 8.0.0、Kotlin 1.8.21、Compose Compiler 1.4.7
 - compileSdk / targetSdk 34，minSdk 26
 - 依赖走阿里云 Maven 镜像（见 `settings.gradle`），国内网络也能同步
