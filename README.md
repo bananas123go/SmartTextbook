@@ -4,6 +4,7 @@
 教材目录来自**国家中小学智慧教育平台**（basic.smartedu.cn）的公开清单，内置一份快照，也可以在线更新后离线使用。
 
 <p>
+  <a href="https://github.com/bananas123go/SmartTextbook/actions/workflows/android.yml"><img alt="Build Debug APK" src="https://github.com/bananas123go/SmartTextbook/actions/workflows/android.yml/badge.svg"></a>
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-1.8.21-7F52FF?logo=kotlin&logoColor=white">
   <img alt="Compose" src="https://img.shields.io/badge/Jetpack%20Compose-1.4.3-4285F4?logo=jetpackcompose&logoColor=white">
   <img alt="Material 3" src="https://img.shields.io/badge/Material%203-1.1.1-6750A4">
