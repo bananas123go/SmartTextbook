@@ -27,10 +27,21 @@
 - **在线阅读**：内置 WebView 打开平台详情页，需要登录时可直接在 App 内完成。
 - **Material 3**：动态取色（Android 12+）、浅色 / 深色 / 跟随系统、大圆角卡片与底部导航。
 
-## 截图
+## 界面预览
 
-<!-- 欢迎提交截图 PR -->
-<p align="center"><em>待补充：教材库 / 详情 / 书架 / 阅读器</em></p>
+> 以下为按应用实际 Material 3 配色与布局渲染的界面预览；真机截图欢迎 PR 替换。
+
+<p align="center">
+  <img src="docs/screenshots/1-library.png" width="48%" alt="教材库">
+  <img src="docs/screenshots/2-detail.png" width="48%" alt="教材详情">
+  <br>
+  <img src="docs/screenshots/3-shelf.png" width="48%" alt="我的书架">
+  <img src="docs/screenshots/4-settings.png" width="48%" alt="设置">
+</p>
+
+## 下载
+
+- 最新版本：[Releases · v1.1](https://github.com/bananas123go/SmartTextbook/releases/latest)（debug 签名 APK，仅供个人学习）
 
 ## 构建
 
