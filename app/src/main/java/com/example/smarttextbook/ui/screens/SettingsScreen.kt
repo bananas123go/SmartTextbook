@@ -223,7 +223,7 @@ fun SettingsScreen(
         }
 
         SettingsSection(title = "关于") {
-            SettingTextRow(title = "版本", subtitle = "1.1（支持账号登录 / 目录更新 / 离线阅读）")
+            SettingTextRow(title = "版本", subtitle = "1.2（阅读器翻页修复 / 记忆阅读进度）")
             SettingActionRow(
                 title = "打开平台网页",
                 subtitle = "basic.smartedu.cn",
